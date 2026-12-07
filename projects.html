@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Nihal Shah</title>
+  <meta name="description" content="Selected technical projects by Nihal Shah — ASHA Saathi AI clinical PWA, Accessibility Smartwatch, ShoppingInKashmir.com, and AlhabibTravels.com.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top-nav is-solid">
+    <a href="index.html" class="nav-brand-mobile">NIHAL SHAH</a>
+    <nav aria-label="Primary Navigation">
+      <ul class="nav-menu">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="experience.html">EXPERIENCE</a></li>
+        <li><a href="projects.html" class="active">PROJECTS</a></li>
+        <li><a href="certificates.html">CERTIFICATES</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <a href="mailto:nihalshah651@gmail.com" class="pill-btn pill-btn--nav">Email me</a>
+      <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-sheet" id="mobile-sheet">
+    <div class="mobile-sheet-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="experience.html">Experience</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a href="mailto:nihalshah651@gmail.com" class="pill-btn pill-btn--orange">Email me</a>
+  </div>
+
+  <main>
+    <section class="sub-hero">
+      <div class="wrap">
+        <div class="sub-hero-row">
+          <div>
+            <span class="eyebrow-orange">SELECTED WORKS</span>
+            <h1 class="sub-h1">Projects</h1>
+            <p class="sub-lead">Click any project card to open its full case study — challenge, architecture, deliverables, and outcomes.</p>
+          </div>
+          <div class="filter-row" role="group" aria-label="Filter projects">
+            <button type="button" class="f-chip active" data-proj-filter="all">All (4)</button>
+            <button type="button" class="f-chip" data-proj-filter="ai">AI &amp; HealthTech</button>
+            <button type="button" class="f-chip" data-proj-filter="hardware">Hardware / IoT</button>
+            <button type="button" class="f-chip" data-proj-filter="web">Web &amp; Commerce</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="wrap">
+        <div class="works-grid">
+          <button type="button" class="work-card" id="asha-saathi" data-proj-cat="ai" data-open-case="asha-saathi" style="scroll-margin-top:96px;">
+            <div class="work-visual work-visual--cover">
+              <img src="assets/project-asha-saathi.jpg" alt="ASHA Saathi voice-first AI clinical PWA cover" class="work-cover" loading="lazy">
+              <div class="work-visual-top">
+                <span>01 / FLAGSHIP</span>
+                <span>AI &amp; HEALTHTECH</span>
+              </div>
+              <div class="work-visual-bottom">
+                <div class="work-visual-metric">
+                  11 min
+                  <small>saved per home visit · 6 MoHFW registers unified</small>
+                </div>
+                <div class="work-visual-tags">
+                  <span class="work-chip">Offline-First PWA</span>
+                  <span class="work-chip">Hindi / Hinglish Voice</span>
+                  <span class="work-chip">Deterministic Triage</span>
+                  <span class="work-chip">Face ID</span>
+                  <span class="work-chip">Form-AAA PDF</span>
+                </div>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div>
+                <h2 class="work-title">ASHA Saathi</h2>
+                <div class="work-cat">Voice-First AI Clinical PWA</div>
+              </div>
+              <span class="work-action">Read case study ↗</span>
+            </div>
+          </button>
+
+          <button type="button" class="work-card" id="smartwatch" data-proj-cat="hardware" data-open-case="smartwatch" style="scroll-margin-top:96px;">
+            <div class="work-visual work-visual--cover">
+              <img src="assets/project-smartwatch.jpg" alt="Accessibility Smartwatch assistive IoT prototype cover" class="work-cover" loading="lazy">
+              <div class="work-visual-top">
+                <span>02 / HARDWARE</span>
+                <span>IOT &amp; ACCESSIBILITY</span>
+              </div>
+              <div class="work-visual-bottom">
+                <div class="work-visual-metric">
+                  +40%
+                  <small>user satisfaction · ₹50,000 budget over 7 months</small>
+                </div>
+                <div class="work-visual-tags">
+                  <span class="work-chip">Ultrasonic Sensors</span>
+                  <span class="work-chip">Tactile &amp; Haptics</span>
+                  <span class="work-chip">Multilingual Voice</span>
+                </div>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div>
+                <h2 class="work-title">Accessibility Smartwatch</h2>
+                <div class="work-cat">Assistive Wearable Prototype</div>
+              </div>
+              <span class="work-action">Read case study ↗</span>
+            </div>
+          </button>
+
+          <button type="button" class="work-card" id="shopping-kashmir" data-proj-cat="web" data-open-case="shopping-kashmir" style="scroll-margin-top:96px;">
+            <div class="work-visual work-visual--cover">
+              <img src="assets/project-shopping-kashmir.jpg" alt="ShoppingInKashmir.com e-commerce marketplace cover" class="work-cover" loading="lazy">
+              <div class="work-visual-top">
+                <span>03 / MARKETPLACE</span>
+                <span>E-COMMERCE &amp; ERP</span>
+              </div>
+              <div class="work-visual-bottom">
+                <div class="work-visual-metric">
+                  −30%
+                  <small>page-load time via Agile sprint optimization</small>
+                </div>
+                <div class="work-visual-tags">
+                  <span class="work-chip">ERP Inventory Sync</span>
+                  <span class="work-chip">Payment Gateways</span>
+                  <span class="work-chip">Agile Tracking</span>
+                </div>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div>
+                <h2 class="work-title">ShoppingInKashmir.com</h2>
+                <div class="work-cat">Secure E-Commerce Marketplace</div>
+              </div>
+              <span class="work-action">Read case study ↗</span>
+            </div>
+          </button>
+
+          <button type="button" class="work-card" id="alhabib-platform" data-proj-cat="web" data-open-case="alhabib-platform" style="scroll-margin-top:96px;">
+            <div class="work-visual work-visual--cover">
+              <img src="assets/project-alhabib-travels.jpg" alt="AlhabibTravels.com travel platform cover" class="work-cover" loading="lazy">
+              <div class="work-visual-top">
+                <span>04 / COMMERCIAL WEB</span>
+                <span>TRAVEL PLATFORM</span>
+              </div>
+              <div class="work-visual-bottom">
+                <div class="work-visual-metric">
+                  −25%
+                  <small>critical deployment bugs with risk-mitigation controls</small>
+                </div>
+                <div class="work-visual-tags">
+                  <span class="work-chip">Full SDLC</span>
+                  <span class="work-chip">Scrum Ceremonies</span>
+                  <span class="work-chip">Live Releases</span>
+                </div>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div>
+                <h2 class="work-title">AlhabibTravels.com</h2>
+                <div class="work-cat">Commercial Travel Web Platform</div>
+              </div>
+              <span class="work-action">Read case study ↗</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="archer-footer">
+    <div class="wrap">
+      <span class="eyebrow-orange">NEXT PAGE</span>
+      <h2 class="footer-cta-title">Certificates<span>.</span></h2>
+      <div class="footer-actions">
+        <a href="certificates.html" class="pill-btn pill-btn--orange">Verify Credentials →</a>
+        <a href="experience.html" class="pill-btn pill-btn--outline-dark">← Experience</a>
+      </div>
+      <div class="footer-meta">
+        <span>© 2026 Nihal Shah · Mumbai, India</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="experience.html">Experience</a>
+          <a href="certificates.html">Certificates</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-bg" id="case-modal" role="dialog" aria-modal="true" aria-label="Project case study">
+    <div class="modal-box" id="case-modal-body"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
